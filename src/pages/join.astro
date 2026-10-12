@@ -1,14 +1,14 @@
 ---
 import Base from '../layouts/Base.astro';
 
-const formId = '1FAIpQLScy95ffgJaS-AltVsN8AunVKHzRH8mh8MMqOx3DijgJ185icQ';
+const formId = '1FAIpQLSdLQVcPp9z2KCins4ovTQ1rI-6kXkrg8mFSmlIyECpYiPYAiw';
 const formEmbed = `https://docs.google.com/forms/d/e/${formId}/viewform?embedded=true`;
 const formOpen = `https://docs.google.com/forms/d/e/${formId}/viewform`;
 
 const steps = [
-  { n: '01', t: 'Apply', d: 'Fill out the membership application on this page. Returning members and new applicants take different paths — the form will route you.' },
-  { n: '02', t: 'Pick a direction', d: 'Tell us whether you lean Mechanical, Avionics, Firmware, Autonomy, Perception, or Business — or that you\u2019re not sure yet. We\u2019ll help you find where you fit.' },
-  { n: '03', t: 'Build', d: 'Get hands-on right away: real drones, real subsystems, real competition deadlines.' },
+  { n: '01', t: 'Apply', d: 'Fill out the Business application on this page. Technical roles are closed this quarter and will reopen in a later cycle.' },
+  { n: '02', t: 'Join Business', d: 'Onboarding, outreach, grants and sponsorships, budgeting, and membership policy — the work that keeps the RSO running.' },
+  { n: '03', t: 'Keep it flying', d: 'Support IARC from the operations side: events, sponsors, and the systems that let the technical subteams build.' },
 ];
 ---
 <Base title="Join · Washington Aerial Robotics">
@@ -17,8 +17,8 @@ const steps = [
       <p class="eyebrow gold reveal">Join the team</p>
       <h1 class="reveal" data-delay="1">All standings.<br>All majors. <span class="accent">All welcome.</span></h1>
       <p class="lead reveal" data-delay="2" style="margin-top:26px">
-        You don't need to have built a drone before — you need to want to. We take members from every
-        academic standing and every major, and we recruit each quarter.
+        You don't need to have built a drone before — you need to want to. This quarter we are
+        recruiting for Business only. Technical subteams are not taking new members until a later cycle.
       </p>
       <div class="reveal" data-delay="3" style="margin-top:36px">
         <a class="btn primary" href="#apply">Apply now →</a>
@@ -29,7 +29,10 @@ const steps = [
 
   <section class="section subteams">
     <div class="container">
-      <p class="eyebrow reveal">Where you could work</p>
+      <p class="eyebrow reveal">How the team is organized</p>
+      <p class="lead reveal" data-delay="1" style="margin-top:18px">
+        Six subteams. This quarter, only Business is open for applications.
+      </p>
       <div class="grid grid-3" style="margin-top:34px">
         <div class="cell reveal">
           <div class="num">SUBTEAM 01 · MECHANICAL</div>
@@ -93,24 +96,21 @@ const steps = [
   <section class="section apply-sec" id="apply">
     <div class="container">
       <p class="eyebrow gold reveal">Application</p>
-      <h2 class="reveal" data-delay="1">Membership form</h2>
+      <h2 class="reveal" data-delay="1">Business application</h2>
       <p class="lead reveal" data-delay="2" style="margin-top:18px">
         Washington Aerial Robotics was founded in Spring 2025 to give students a place to build autonomous
         drones and develop real design skills — with IARC as the goal. Use your UW email.
       </p>
       <div class="about-app reveal">
-        <p>Six subteams: <strong>Mechanical</strong> (structures, testbed, propulsion, hardware integration),
-          <strong>Avionics</strong> (flight-controller, power, and ESC PCBs),
-          <strong>Firmware</strong> (flight-control software, ground station, comms, tuning),
-          <strong>Autonomy</strong> (planning, multi-agent coordination, flight computer),
-          <strong>Perception</strong> (cameras, detection, SLAM, mapping),
-          and <strong>Business</strong> (onboarding, outreach, sponsorships, budget).</p>
+        <p>This quarter we are recruiting for <strong>Business</strong> only: onboarding, outreach,
+          grants and sponsorships, budgeting, and membership policy.
+          Mechanical, Avionics, Firmware, Autonomy, and Perception are not taking new members this cycle.</p>
         <p>Expect a 1-hour all-team meeting every other week, a 1-hour subteam meeting each week, ownership of your tasks, and proactive communication.</p>
       </div>
       <div class="gform reveal">
         <iframe
           src={formEmbed}
-          title="WAAR membership application"
+          title="WAAR Business application"
           loading="lazy"
         >Loading…</iframe>
         <p class="gform-open">
