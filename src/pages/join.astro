@@ -1,14 +1,10 @@
 ---
 import Base from '../layouts/Base.astro';
 
-const formId = '1FAIpQLSdLQVcPp9z2KCins4ovTQ1rI-6kXkrg8mFSmlIyECpYiPYAiw';
-const formEmbed = `https://docs.google.com/forms/d/e/${formId}/viewform?embedded=true`;
-const formOpen = `https://docs.google.com/forms/d/e/${formId}/viewform`;
-
 const steps = [
-  { n: '01', t: 'Apply', d: 'Fill out the Business application on this page. Technical roles are closed this quarter and will reopen in a later cycle.' },
-  { n: '02', t: 'Join Business', d: 'Onboarding, outreach, grants and sponsorships, budgeting, and membership policy — the work that keeps the RSO running.' },
-  { n: '03', t: 'Keep it flying', d: 'Support IARC from the operations side: events, sponsors, and the systems that let the technical subteams build.' },
+  { n: '01', t: 'Applications closed', d: 'We are not recruiting this quarter. The next cycle will be announced on Instagram and this site.' },
+  { n: '02', t: 'Stay in the loop', d: 'Follow @uw_waar and check Updates so you see the window as soon as it opens.' },
+  { n: '03', t: 'Reach out', d: 'Questions about the team or a future cycle? Email us \u2014 we read every message.' },
 ];
 ---
 <Base title="Join · Washington Aerial Robotics">
@@ -17,11 +13,11 @@ const steps = [
       <p class="eyebrow gold reveal">Join the team</p>
       <h1 class="reveal" data-delay="1">All standings.<br>All majors. <span class="accent">All welcome.</span></h1>
       <p class="lead reveal" data-delay="2" style="margin-top:26px">
-        You don't need to have built a drone before — you need to want to. This quarter we are
-        recruiting for Business only. Technical subteams are not taking new members until a later cycle.
+        You don't need to have built a drone before — you need to want to. Applications are closed
+        this quarter. Watch Instagram and this site for the next cycle.
       </p>
       <div class="reveal" data-delay="3" style="margin-top:36px">
-        <a class="btn primary" href="#apply">Apply now →</a>
+        <a class="btn primary" href="https://www.instagram.com/uw_waar/" target="_blank" rel="noopener">Follow on Instagram →</a>
         <a class="btn" href="mailto:washingtonaerialrobotics@gmail.com" style="margin-left:10px">Email us</a>
       </div>
     </div>
@@ -31,7 +27,7 @@ const steps = [
     <div class="container">
       <p class="eyebrow reveal">How the team is organized</p>
       <p class="lead reveal" data-delay="1" style="margin-top:18px">
-        Six subteams. This quarter, only Business is open for applications.
+        Six subteams make it happen. None are taking new members this quarter.
       </p>
       <div class="grid grid-3" style="margin-top:34px">
         <div class="cell reveal">
@@ -96,26 +92,14 @@ const steps = [
   <section class="section apply-sec" id="apply">
     <div class="container">
       <p class="eyebrow gold reveal">Application</p>
-      <h2 class="reveal" data-delay="1">Business application</h2>
+      <h2 class="reveal" data-delay="1">Applications are closed</h2>
       <p class="lead reveal" data-delay="2" style="margin-top:18px">
-        Washington Aerial Robotics was founded in Spring 2025 to give students a place to build autonomous
-        drones and develop real design skills — with IARC as the goal. Use your UW email.
+        We are not recruiting this quarter. Follow @uw_waar on Instagram and check Updates for the
+        next window, or email us if you have questions.
       </p>
-      <div class="about-app reveal">
-        <p>This quarter we are recruiting for <strong>Business</strong> only: onboarding, outreach,
-          grants and sponsorships, budgeting, and membership policy.
-          Mechanical, Avionics, Firmware, Autonomy, and Perception are not taking new members this cycle.</p>
-        <p>Expect a 1-hour all-team meeting every other week, a 1-hour subteam meeting each week, ownership of your tasks, and proactive communication.</p>
-      </div>
-      <div class="gform reveal">
-        <iframe
-          src={formEmbed}
-          title="WAAR Business application"
-          loading="lazy"
-        >Loading…</iframe>
-        <p class="gform-open">
-          <a href={formOpen} target="_blank" rel="noopener">Open the form in a new tab →</a>
-        </p>
+      <div class="reveal" data-delay="3" style="margin-top:28px">
+        <a class="btn primary" href="https://www.instagram.com/uw_waar/" target="_blank" rel="noopener">Instagram · @uw_waar</a>
+        <a class="btn" href="mailto:washingtonaerialrobotics@gmail.com" style="margin-left:10px">Email us</a>
       </div>
     </div>
   </section>
@@ -134,12 +118,6 @@ const steps = [
   .apply-sec{padding-top:0}
   .apply-sec .container{display:flex;flex-direction:column;align-items:center;text-align:center}
   .apply-sec .eyebrow{justify-content:center}
-  .apply-sec .lead,.apply-sec .about-app,.apply-sec .gform{width:100%;max-width:820px;margin-left:auto;margin-right:auto}
-  .about-app{margin-top:22px;color:var(--muted);font-size:15px;line-height:1.65;display:grid;gap:14px;text-align:left}
-  .about-app strong{color:var(--text);font-weight:600}
-  .gform{margin-top:36px;max-width:820px}
-  .gform iframe{width:100%;height:min(2200px, 90vh);min-height:1400px;border:1px solid var(--line-soft);background:#fff}
-  .gform-open{margin-top:14px;font-size:14.5px}
-  .gform-open a{color:var(--gold)}
+  .apply-sec .lead{width:100%;max-width:820px;margin-left:auto;margin-right:auto}
   @media (max-width:820px){.steps{grid-template-columns:1fr}}
 </style>
