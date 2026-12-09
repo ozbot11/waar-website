@@ -11,8 +11,9 @@ export type OrgPerson = {
 
 export const technicalLead: OrgPerson = {
   title: 'Technical Lead',
-  name: 'Francisco Flores',
-  photo: '/team/francisco.jpg',
+  name: 'Erim Evren',
+  photo: '/team/erim.jpg',
+  initials: 'EE',
   areas: [
     'Sets technical direction for the team',
     'IARC mission architecture',
@@ -35,9 +36,8 @@ export const deputies: OrgPerson[] = [
   },
   {
     title: 'Technical Assistant Lead',
-    name: 'Erim Evren',
-    photo: '/team/erim.jpg',
-    initials: 'EE',
+    name: 'Francisco Flores',
+    photo: '/team/francisco.jpg',
     areas: [
       'Supports the technical lead',
       'Cross-subsystem coordination',
