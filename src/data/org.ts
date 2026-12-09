@@ -10,7 +10,7 @@ export type OrgPerson = {
 };
 
 export const technicalLead: OrgPerson = {
-  title: 'Technical Lead',
+  title: 'President & Technical Lead',
   name: 'Erim Evren',
   photo: '/team/erim.jpg',
   initials: 'EE',
