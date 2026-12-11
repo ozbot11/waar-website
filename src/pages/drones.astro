@@ -56,11 +56,6 @@ import DroneViewer from '../components/DroneViewer.astro';
           <h3>WAAR-01</h3>
           <p class="p">The current competition airframe — designed in CAD by the Mechanical subteam.</p>
         </article>
-        <article class="build reveal" data-delay="1">
-          <div class="tag mono">ARCHIVE</div>
-          <h3>Prototype</h3>
-          <p class="p">Placeholder for an earlier build. Document what you learned and what changed.</p>
-        </article>
       </div>
     </div>
   </section>
@@ -74,7 +69,7 @@ import DroneViewer from '../components/DroneViewer.astro';
   .spec .v{font-size:14.5px;color:var(--text)}
   .subsystems{background:linear-gradient(180deg,var(--bg) 0%,#0E0A18 100%);border-block:1px solid var(--line-soft)}
   .p{font-size:14.5px;line-height:1.6;color:var(--muted);margin-top:14px;max-width:40ch}
-  .builds{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line-soft);border:1px solid var(--line-soft)}
+  .builds{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:1px;background:var(--line-soft);border:1px solid var(--line-soft)}
   .build{background:var(--bg-2);padding:clamp(26px,3vw,42px)}
   .build .tag{font-size:10.5px;letter-spacing:.2em;color:var(--gold);margin-bottom:14px}
   .build h3{margin-bottom:6px}

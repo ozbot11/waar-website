@@ -1,0 +1,122 @@
+---
+import Base from '../layouts/Base.astro';
+import SponsorLogos from '../components/SponsorLogos.astro';
+import { sponsorEmail } from '../data/sponsors';
+
+const mailto = `mailto:${sponsorEmail}?subject=${encodeURIComponent('Sponsoring Washington Aerial Robotics')}`;
+
+const uses = [
+  { n: '01', t: 'Flight hardware', d: 'Motors, ESCs, flight controllers, cameras, compute boards, sensors, and batteries for every airframe we fly.' },
+  { n: '02', t: 'Fabrication', d: 'PCB manufacturing for our custom avionics, plus materials and machining for frames and test rigs.' },
+  { n: '03', t: 'Competition', d: 'Registration and travel to the International Aerial Robotics Competition, where our drones fly the mission for real.' },
+];
+
+const ways = [
+  { t: 'Funding', d: 'Direct financial support for parts, fabrication, and competition costs.' },
+  { t: 'In-kind', d: 'Software licenses, components, or manufacturing services — the way SolidWorks, Ansys, and SimScale support us today.' },
+  { t: 'Mentorship', d: 'Engineers who can review designs, share lessons from industry, or host a technical talk.' },
+];
+
+const perks = [
+  { t: 'Your logo on our site', d: 'Featured on the home page and this page, linked to your company.' },
+  { t: 'Recognition', d: 'Thanks on our Instagram and LinkedIn as we build, test, and compete.' },
+  { t: 'Access to talent', d: 'Meet UW students working hands-on in CAD, PCB design, embedded systems, controls, and robotics software.' },
+];
+---
+<Base
+  title="Sponsor · Washington Aerial Robotics"
+  description="Support a University of Washington student team building autonomous drones for the International Aerial Robotics Competition."
+>
+  <section class="page-head">
+    <div class="container">
+      <p class="eyebrow gold reveal">Partner with us</p>
+      <h1 class="reveal" data-delay="1">Help us put <span class="accent">autonomy</span> in the air.</h1>
+      <p class="lead reveal" data-delay="2" style="margin-top:26px">
+        Washington Aerial Robotics is a student team at the University of Washington designing, building,
+        and flying autonomous drones for the International Aerial Robotics Competition. Sponsors make that
+        possible — every part we fly and every trip to competition depends on them.
+      </p>
+      <div class="reveal" data-delay="3" style="margin-top:36px">
+        <a class="btn gold" href={mailto}>Become a sponsor →</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section uses">
+    <div class="container">
+      <p class="eyebrow reveal">Where your support goes</p>
+      <div class="grid grid-3" style="margin-top:34px">
+        {uses.map((u, i) => (
+          <div class="cell reveal" data-delay={String(i)}>
+            <div class="num">{u.n}</div>
+            <h3 style="margin:14px 0 12px">{u.t}</h3>
+            <p class="p">{u.d}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container two-col">
+      <div>
+        <p class="eyebrow reveal">Ways to support</p>
+        <ul class="list">
+          {ways.map((w, i) => (
+            <li class="reveal" data-delay={String(i)}>
+              <h3>{w.t}</h3>
+              <p class="p">{w.d}</p>
+            </li>
+          ))}
+        </ul>
+      </div>
+      <div>
+        <p class="eyebrow gold reveal">What sponsors get</p>
+        <ul class="list">
+          {perks.map((p, i) => (
+            <li class="reveal" data-delay={String(i)}>
+              <h3>{p.t}</h3>
+              <p class="p">{p.d}</p>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section current">
+    <div class="container">
+      <p class="eyebrow gold reveal">Current sponsors</p>
+      <p class="lead reveal" data-delay="1" style="margin-top:18px">Thank you to the partners behind our aircraft.</p>
+      <SponsorLogos delay="2" />
+    </div>
+  </section>
+
+  <section class="section cta">
+    <div class="container">
+      <h2 class="reveal">Let's talk.</h2>
+      <p class="lead reveal" data-delay="1" style="margin-top:18px">
+        Email us and we'll follow up with details on how your support would be used and recognized.
+      </p>
+      <div class="reveal" data-delay="2" style="margin-top:28px">
+        <a class="btn gold" href={mailto}>Email {sponsorEmail}</a>
+      </div>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .uses{background:linear-gradient(180deg,var(--bg) 0%,#0E0A18 100%);border-block:1px solid var(--line-soft)}
+  .p{font-size:14.5px;line-height:1.6;color:var(--muted);max-width:44ch}
+  .two-col{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,6vw,90px)}
+  .list{list-style:none;margin:30px 0 0;padding:0;border-top:1px solid var(--line-soft)}
+  .list li{padding:24px 0;border-bottom:1px solid var(--line-soft)}
+  .list h3{margin-bottom:8px}
+  .current{padding-top:0;text-align:center}
+  .current .eyebrow{justify-content:center}
+  .current .lead{margin-left:auto;margin-right:auto}
+  .cta{padding-top:0}
+  .cta .container{display:flex;flex-direction:column;align-items:center;text-align:center}
+  .cta .lead{max-width:60ch}
+  @media (max-width:820px){.two-col{grid-template-columns:1fr}}
+</style>
